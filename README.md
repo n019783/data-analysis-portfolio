@@ -1,4 +1,4 @@
-# data-analysis-portfolio
+# Data-Analysis-Portfolio
 My Data Analysis and Research Projects
 # Data Analysis & Research Portfolio
 
