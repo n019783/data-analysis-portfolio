@@ -3,88 +3,276 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nuzhat | Data Analysis Portfolio</title>
+<title>Nuzhat | Research & Data Portfolio</title>
+
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f5f7fa;
-  color: #243047;
+:root {
+ --green:#285b46;
+ --dark:#173d30;
+ --sage:#e8f0e8;
+ --cream:#f8faf6;
+ --text:#33463c;
+ --muted:#718076;
+ --white:#ffffff;
 }
-header {
-  background: #163b59;
-  color: white;
-  text-align: center;
-  padding: 65px 20px;
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:var(--cream);
+ color:var(--text);
+ line-height:1.7;
 }
-header h1 { font-size: 38px; }
-header p { font-size: 18px; }
-main {
-  max-width: 850px;
-  margin: 30px auto;
-  padding: 20px;
+nav{
+ position:sticky;top:0;z-index:10;
+ background:#ffffffed;
+ backdrop-filter:blur(10px);
+ padding:15px 7%;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;
+ border-bottom:1px solid #e4ebe4;
 }
-section {
-  background: white;
-  padding: 25px;
-  margin-bottom: 20px;
-  border-radius: 12px;
+.logo{font-size:23px;font-weight:bold;color:var(--green)}
+nav a{
+ text-decoration:none;color:var(--text);
+ margin:0 9px;font-size:14px;
 }
-h2 { color: #176b87; }
-footer {
-  text-align: center;
-  padding: 25px;
-  background: #163b59;
-  color: white;
+nav a:hover{color:#4a8c65}
+.hero{
+ padding:95px 20px 100px;
+ background:linear-gradient(135deg,#e7f0e5,#f8faf6);
+ text-align:center;
 }
-a { color: #176b87; }
+.eyebrow{
+ color:#548364;letter-spacing:3px;
+ font-size:12px;font-weight:bold;
+}
+.hero h1{
+ color:var(--dark);
+ font-size:clamp(34px,6vw,58px);
+ line-height:1.2;margin:18px 0;
+}
+.hero p{
+ max-width:650px;margin:12px auto;
+ color:#63766a;font-size:17px;
+}
+.btn{
+ display:inline-block;
+ padding:12px 25px;
+ border-radius:30px;
+ background:var(--green);
+ color:white;text-decoration:none;
+ margin:10px 5px;
+ font-weight:bold;
+}
+.btn.light{
+ background:white;color:var(--green);
+ border:1px solid #b9cdbd;
+}
+.container{
+ max-width:1050px;margin:auto;
+ padding:65px 23px;
+}
+.heading{text-align:center;margin-bottom:35px}
+.heading small{color:#72937a;letter-spacing:2px}
+.heading h2{
+ color:var(--green);font-size:30px;
+ margin:8px 0;
+}
+.card{
+ background:white;border:1px solid #e6ece5;
+ border-radius:15px;padding:27px;
+ box-shadow:0 5px 20px #203b2c08;
+}
+.about-grid{
+ display:grid;grid-template-columns:1fr 2fr;
+ gap:25px;align-items:center;
+}
+.profile{
+ background:var(--sage);padding:30px;
+ border-radius:15px;text-align:center;
+}
+.profile .initial{
+ font-size:60px;color:var(--green);
+ font-weight:bold;
+}
+.profile p{font-size:14px;color:var(--muted)}
+.skills{
+ display:flex;flex-wrap:wrap;
+ gap:12px;justify-content:center;
+}
+.skills span{
+ background:var(--sage);
+ color:var(--green);
+ border-radius:25px;padding:9px 17px;
+ font-size:14px;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:20px;
+}
+.project{
+ background:white;padding:25px;
+ border-radius:14px;
+ border:1px solid #e3ebe3;
+ border-bottom:4px solid #83a98a;
+}
+.project h3{color:var(--green)}
+.project p{color:var(--muted);font-size:14px}
+.tag{
+ display:inline-block;background:var(--sage);
+ color:var(--green);padding:5px 10px;
+ border-radius:5px;font-size:12px;
+}
+.education h3{color:var(--green)}
+.contact{text-align:center;background:#eaf2e8}
+footer{
+ background:var(--dark);
+ color:white;text-align:center;
+ padding:30px 15px;
+}
+footer a{color:#d4e9d3}
+@media(max-width:650px){
+ nav{justify-content:center;gap:12px}
+ nav div{text-align:center}
+ nav a{display:inline-block;margin:5px}
+ .about-grid{grid-template-columns:1fr}
+ .hero{padding:65px 17px}
+}
 </style>
 </head>
+
 <body>
 
-<header>
-<h1>Nuzhat Tabassum Muniza</h1>
-<p>Agriculture Graduate | Data Analyst | Research Enthusiast</p>
-<p>Welcome to My Professional Portfolio</p>
+<nav>
+ <div class="logo">NUZHAT.</div>
+ <div>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="eyebrow">AGRICULTURE • DATA • RESEARCH</div>
+ <h1>Nuzhat Tabassum Muniza</h1>
+ <p>Agriculture Graduate | R Programmer |
+ Research Enthusiast</p>
+ <p>Exploring Data, Understanding Research
+ and Creating Meaningful Insights.</p>
+ <a class="btn" href="#projects">Explore My Work</a>
+ <a class="btn light"
+ href="https://github.com/n019783">GitHub Profile</a>
 </header>
 
-<main>
-<section>
-<h2>About Me</h2>
-<p>I am an Agriculture Graduate interested in
-Data Analysis, agro-project based woeks, Research and Data Visualization.</p>
+<section class="container" id="about">
+ <div class="heading">
+  <small>GET TO KNOW ME</small>
+  <h2>About Me</h2>
+ </div>
+ <div class="about-grid">
+  <div class="profile">
+   <div class="initial">N</div>
+   <h3>Nuzhat Muniza</h3>
+   <p>Agriculture Graduate<br>Bangladesh</p>
+  </div>
+  <div class="card">
+   <h3>Hello, Welcome to My Portfolio!</h3>
+   <p>
+   I am an Agriculture Graduate from PSTU
+   with an interest in Data Analysis,
+   Research and Data Visualization.
+   </p>
+   <p>
+   I enjoy exploring data, working with
+   R Programming and learning analytical
+   approaches to understand real-world
+   agricultural and research problems.
+   </p>
+  </div>
+ </div>
 </section>
 
-<section>
-<h2>Skills</h2>
-<ul>
-<li>R Programming</li>
-<li>Data Analysis</li>
-<li>Statistical Analysis</li>
-<li>Data Visualization</li>
-<li>Agricultural Research</li>
-</ul>
+<section class="container" id="education">
+ <div class="heading">
+  <small>ACADEMIC BACKGROUND</small>
+  <h2>Education</h2>
+ </div>
+ <div class="card education">
+  <h3>Agriculture Graduate</h3>
+  <p>Patuakhali Science and Technology
+  University (PSTU), Bangladesh</p>
+  <p>Academic interests: Agriculture,
+  Research and Data Analysis.</p>
+ </div>
 </section>
 
-<section>
-<h2>Projects</h2>
-<p>My Data Analysis and Research Projects will be
-published here soon.</p>
+<section class="container" id="skills">
+ <div class="heading">
+  <small>WHAT I WORK WITH</small>
+  <h2>Technical Skills</h2>
+ </div>
+ <div class="card">
+  <div class="skills">
+   <span>R Programming</span>
+   <span>Data Analysis</span>
+   <span>Statistical Analysis</span>
+   <span>Data Visualization</span>
+   <span>Agricultural Research</span>
+   <span>Research Writing</span>
+  </div>
+ </div>
 </section>
 
-<section>
-<h2>Education</h2>
-<p>Agriculture Graduate</p>
+<section class="container" id="projects">
+ <div class="heading">
+  <small>MY WORK</small>
+  <h2>Projects & Research</h2>
+ </div>
+ <div class="grid">
+  <div class="project">
+   <span class="tag">R Programming</span>
+   <h3>Data Analysis Projects</h3>
+   <p>R-based data analysis and statistical
+   exploration.</p>
+  </div>
+  <div class="project">
+   <span class="tag">Visualization</span>
+   <h3>Data Visualization</h3>
+   <p>Presenting data through meaningful
+   charts, graphs and maps.</p>
+  </div>
+  <div class="project">
+   <span class="tag">Research</span>
+   <h3>Agricultural Research</h3>
+   <p>Research interests in agriculture,
+   data and evidence-based analysis.</p>
+  </div>
+ </div>
 </section>
 
-<section>
-<h2>Contact</h2>
-<p>Bangladesh</p>
+<section class="container" id="contact">
+ <div class="card contact">
+  <div class="heading">
+   <small>GET IN TOUCH</small>
+   <h2>Let's Connect</h2>
+  </div>
+  <p>Interested in research, data analysis
+  and academic collaboration.</p>
+  <a class="btn"
+   href="https://github.com/n019783">
+   Visit My GitHub
+  </a>
+ </div>
 </section>
-</main>
 
 <footer>
-<p>© 2026 Nuzhat | My Portfolio</p>
+ <h3>Nuzhat Tabassum Muniza</h3>
+ <p>Agriculture | Data Analysis | Research</p>
+ <p>© 2026 All Rights Reserved</p>
 </footer>
 
 </body>
