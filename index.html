@@ -7,7 +7,12 @@
 
 <title>Nuzhat Tabassum Muniza | Research Portfolio</title>
 
+<!-- Font Awesome Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -22,21 +27,30 @@ body {
     line-height: 1.7;
 }
 
+/* HEADER */
+
 header {
     background: #244b3a;
     color: white;
     text-align: center;
-    padding: 45px 20px;
+    padding: 55px 20px;
 }
 
 header h1 {
-    font-size: 34px;
-    margin-bottom: 8px;
+    font-size: 36px;
+    margin-bottom: 10px;
 }
+
+header p {
+    color: #dce9df;
+    font-size: 16px;
+}
+
+/* NAVIGATION */
 
 nav {
     background: #183729;
-    padding: 15px;
+    padding: 16px;
     text-align: center;
     position: sticky;
     top: 0;
@@ -55,31 +69,40 @@ nav a:hover {
     color: #b9d8bd;
 }
 
+/* MAIN CONTAINER */
+
 .container {
     max-width: 1000px;
     margin: auto;
     padding: 25px 20px;
 }
 
+/* SECTIONS */
+
 section {
     background: white;
     margin: 25px 0;
-    padding: 30px;
+    padding: 32px;
     border-radius: 12px;
     box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-    scroll-margin-top: 75px;
+    scroll-margin-top: 85px;
 }
 
 h2 {
     color: #24543d;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
     border-bottom: 2px solid #dce8dd;
-    padding-bottom: 8px;
+    padding-bottom: 10px;
+    font-size: 25px;
 }
 
 h3 {
     color: #365b45;
-    margin: 12px 0 6px;
+    margin: 14px 0 7px;
+}
+
+p {
+    margin-bottom: 12px;
 }
 
 ul {
@@ -90,12 +113,29 @@ li {
     margin-bottom: 7px;
 }
 
-.project-card, .publication-card {
+/* PROJECT CARDS */
+
+.project-card {
     border-left: 4px solid #72977b;
     padding: 18px;
     margin: 18px 0;
     background: #f8faf7;
     border-radius: 5px;
+}
+
+/* PUBLICATION CARDS */
+
+.publication-card {
+    border-left: 4px solid #72977b;
+    padding: 20px;
+    margin: 20px 0;
+    background: #f8faf7;
+    border-radius: 5px;
+}
+
+.publication-card h3 {
+    color: #24543d;
+    font-size: 18px;
 }
 
 .publication-card a {
@@ -110,21 +150,47 @@ li {
     text-decoration: underline;
 }
 
-.contact a {
-    color: #286343;
-    text-decoration: none;
-}
+/* FOOTER */
 
 footer {
     background: #183729;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 28px 20px;
 }
 
-@media(max-width:650px) {
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 18px;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #b9d8bd;
+    transform: translateY(-5px);
+}
+
+footer p {
+    font-size: 13px;
+    color: #dce9df;
+    margin-bottom: 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
     header h1 {
-        font-size: 26px;
+        font-size: 27px;
     }
 
     nav a {
@@ -136,30 +202,58 @@ footer {
     section {
         padding: 22px 18px;
     }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .footer-social {
+        gap: 24px;
+    }
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+
     <h1>Nuzhat Tabassum Muniza</h1>
+
     <p>Agriculture Graduate | Research Enthusiast | Data Analysis</p>
+
     <p>Soil Science | Sustainable Agriculture | Plant Health</p>
+
 </header>
 
+
+<!-- NAVIGATION BAR -->
+
 <nav>
+
     <a href="#about">About</a>
+
     <a href="#education">Education</a>
+
     <a href="#skills">Skills</a>
+
     <a href="#projects">Projects</a>
+
     <a href="#publications">Publications</a>
+
     <a href="#contact">Contact</a>
+
 </nav>
+
 
 <div class="container">
 
+
 <!-- ABOUT SECTION -->
+
 <section id="about">
 
     <h2>About Me</h2>
@@ -189,14 +283,21 @@ footer {
 
 </section>
 
+
 <!-- EDUCATION SECTION -->
+
 <section id="education">
 
     <h2>Education</h2>
 
     <h3>B.Sc. (Honours) in Agriculture</h3>
 
-    <p><strong>Patuakhali Science and Technology University</strong></p>
+    <p>
+    <strong>
+    Patuakhali Science and Technology University
+    </strong>
+    </p>
+
     <p>Bangladesh | 2022–2026</p>
 
     <p>
@@ -206,7 +307,9 @@ footer {
 
 </section>
 
+
 <!-- SKILLS SECTION -->
+
 <section id="skills">
 
     <h2>Technical Skills</h2>
@@ -242,14 +345,18 @@ footer {
 
 </section>
 
+
 <!-- PROJECTS SECTION -->
+
 <section id="projects">
 
     <h2>Projects & Research Experience</h2>
 
     <div class="project-card">
 
-        <h3>Salt Stress and Biochar-Enriched Vermicompost in Beetroot</h3>
+        <h3>
+        Salt Stress and Biochar-Enriched Vermicompost in Beetroot
+        </h3>
 
         <p>
         Undergraduate thesis investigating the interactive
@@ -258,6 +365,7 @@ footer {
         </p>
 
     </div>
+
 
     <div class="project-card">
 
@@ -271,6 +379,7 @@ footer {
 
     </div>
 
+
     <div class="project-card">
 
         <h3>Papaya Chitosan Coating Research</h3>
@@ -282,6 +391,7 @@ footer {
         </p>
 
     </div>
+
 
     <div class="project-card">
 
@@ -296,7 +406,9 @@ footer {
 
 </section>
 
+
 <!-- PUBLICATIONS SECTION -->
+
 <section id="publications">
 
     <h2>Research Publications</h2>
@@ -307,84 +419,172 @@ footer {
     environmental sustainability and agricultural technologies.
     </p>
 
+
     <div class="publication-card">
 
-        <h3>Toxicological Risks of Industrial Waste in Agricultural Soils for Food Safety and Environmental Sustainability</h3>
+        <h3>
+        Toxicological Risks of Industrial Waste in Agricultural
+        Soils for Food Safety and Environmental Sustainability
+        </h3>
 
         <p><strong>Journal:</strong> Discover Soil</p>
+
         <p><strong>Year:</strong> 2026</p>
-        <p><strong>DOI:</strong> 10.1007/s44378-026-00309-7</p>
+
+        <p>
+        <strong>DOI:</strong>
+        10.1007/s44378-026-00309-7
+        </p>
 
         <a href="https://doi.org/10.1007/s44378-026-00309-7"
-        target="_blank">View Publication →</a>
+        target="_blank">
+        View Publication →
+        </a>
 
     </div>
 
+
     <div class="publication-card">
 
-        <h3>Biochar-Based Strategies for Improving Soil Fertility and Mitigating Environmental Pollution</h3>
+        <h3>
+        Biochar-Based Strategies for Improving Soil Fertility
+        and Mitigating Environmental Pollution
+        </h3>
 
         <p><strong>Journal:</strong> Discover Environment</p>
+
         <p><strong>Year:</strong> 2026</p>
-        <p><strong>DOI:</strong> 10.1007/s44274-026-00730-3</p>
+
+        <p>
+        <strong>DOI:</strong>
+        10.1007/s44274-026-00730-3
+        </p>
 
         <a href="https://doi.org/10.1007/s44274-026-00730-3"
-        target="_blank">View Publication →</a>
+        target="_blank">
+        View Publication →
+        </a>
 
     </div>
+
 
     <div class="publication-card">
 
-        <h3>GeoAI Driven Precision Agriculture: Enhancing Crop Productivity and Sustainability in Changing Climate</h3>
+        <h3>
+        GeoAI Driven Precision Agriculture: Enhancing Crop
+        Productivity and Sustainability in Changing Climate
+        </h3>
 
-        <p><strong>Publication:</strong> World News of Natural Sciences</p>
+        <p>
+        <strong>Publication:</strong>
+        World News of Natural Sciences
+        </p>
+
         <p><strong>Year:</strong> 2026</p>
-        <p><strong>DOI:</strong> 10.5281/zenodo.20046275</p>
+
+        <p>
+        <strong>DOI:</strong>
+        10.5281/zenodo.20046275
+        </p>
 
         <a href="https://doi.org/10.5281/zenodo.20046275"
-        target="_blank">View Publication →</a>
+        target="_blank">
+        View Publication →
+        </a>
 
     </div>
+
 
     <div class="publication-card">
 
         <h3>ScienceDirect Research Publication</h3>
 
         <p><strong>Platform:</strong> ScienceDirect</p>
+
         <p><strong>Year:</strong> 2026</p>
 
         <a href="https://www.sciencedirect.com/science/article/pii/S2950476726000061"
-        target="_blank">View Publication →</a>
+        target="_blank">
+        View Publication →
+        </a>
 
     </div>
 
 </section>
 
-<!-- CONTACT SECTION -->
-<section id="contact" class="contact">
+
+<!-- CONTACT ANCHOR -->
+
+<section id="contact">
 
     <h2>Contact</h2>
 
     <p>
-    <strong>Email:</strong>
-    <a href="mailto:nujhatmunija195@gmail.com">
-    nujhatmunija195@gmail.com</a>
+    You can connect with me through the social media and
+    contact icons at the bottom of this page.
     </p>
-
-    <p>
-    <strong>LinkedIn:</strong>
-    <a href="https://www.linkedin.com/in/nuzhattabassummuniza"
-    target="_blank">View LinkedIn Profile</a>
-    </p>
-
-    <p><strong>Location:</strong> Barishal, Bangladesh</p>
 
 </section>
 
+
 </div>
 
+
+<!-- FOOTER WITH ONLY ICONS -->
+
 <footer>
-    <p>© 2026 Nuzhat Tabassum Muniza | Research Portfolio</p>
+
+    <div class="footer-social">
+
+        <!-- EMAIL ICON -->
+
+        <a href="mailto:nujhatmunija195@gmail.com"
+        title="Email" aria-label="Email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+        </a>
+
+
+        <!-- PHONE ICON -->
+
+        <a href="tel:+8801978384804"
+        title="Phone" aria-label="Phone">
+
+            <i class="fa-solid fa-phone"></i>
+
+        </a>
+
+
+        <!-- LINKEDIN ICON -->
+
+        <a href="https://www.linkedin.com/in/nuzhattabassummuniza"
+        target="_blank"
+        title="LinkedIn"
+        aria-label="LinkedIn">
+
+            <i class="fa-brands fa-linkedin-in"></i>
+
+        </a>
+
+
+        <!-- GITHUB ICON -->
+
+        <a href="https://github.com/n019783"
+        target="_blank"
+        title="GitHub"
+        aria-label="GitHub">
+
+            <i class="fa-brands fa-github"></i>
+
+        </a>
+
+    </div>
+
+    <p>
+    © 2026 Nuzhat Tabassum Muniza. All Rights Reserved.
+    </p>
+
 </footer>
 
 </body>
