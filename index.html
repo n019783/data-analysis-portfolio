@@ -1,352 +1,390 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> NUZHAT | Research & Data Portfolio</title>
+
+<title>Nuzhat Tabassum Muniza | Research Portfolio</title>
 
 <style>
-:root {
- --green:#285b46;
- --dark:#173d30;
- --sage:#e8f0e8;
- --cream:#f8faf6;
- --text:#33463c;
- --muted:#718076;
- --white:#ffffff;
-}
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:var(--cream);
- color:var(--text);
- line-height:1.7;
-}
-nav{
- position:sticky;top:0;z-index:10;
- background:#ffffffed;
- backdrop-filter:blur(10px);
- padding:15px 7%;
- display:flex;justify-content:space-between;
- align-items:center;flex-wrap:wrap;
- border-bottom:1px solid #e4ebe4;
-}
-.logo{font-size:23px;font-weight:bold;color:var(--green)}
-nav a{
- text-decoration:none;color:var(--text);
- margin:0 9px;font-size:14px;
-}
-nav a:hover{color:#4a8c65}
-.hero{
- padding:95px 20px 100px;
- background:linear-gradient(135deg,#e7f0e5,#f8faf6);
- text-align:center;
-}
-.eyebrow{
- color:#548364;letter-spacing:3px;
- font-size:12px;font-weight:bold;
-}
-.hero h1{
- color:var(--dark);
- font-size:clamp(34px,6vw,58px);
- line-height:1.2;margin:18px 0;
-}
-.hero p{
- max-width:650px;margin:12px auto;
- color:#63766a;font-size:17px;
-}
-.btn{
- display:inline-block;
- padding:12px 25px;
- border-radius:30px;
- background:var(--green);
- color:white;text-decoration:none;
- margin:10px 5px;
- font-weight:bold;
-}
-.btn.light{
- background:white;color:var(--green);
- border:1px solid #b9cdbd;
-}
-.container{
- max-width:1050px;margin:auto;
- padding:65px 23px;
-}
-.heading{text-align:center;margin-bottom:35px}
-.heading small{color:#72937a;letter-spacing:2px}
-.heading h2{
- color:var(--green);font-size:30px;
- margin:8px 0;
-}
-.card{
- background:white;border:1px solid #e6ece5;
- border-radius:15px;padding:27px;
- box-shadow:0 5px 20px #203b2c08;
-}
-.about-grid{
- display:grid;grid-template-columns:1fr 2fr;
- gap:25px;align-items:center;
-}
-.profile{
- background:var(--sage);padding:30px;
- border-radius:15px;text-align:center;
-}
-.profile .initial{
- font-size:60px;color:var(--green);
- font-weight:bold;
-}
-.profile p{font-size:14px;color:var(--muted)}
-.skills{
- display:flex;flex-wrap:wrap;
- gap:12px;justify-content:center;
-}
-.skills span{
- background:var(--sage);
- color:var(--green);
- border-radius:25px;padding:9px 17px;
- font-size:14px;
-}
-.grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
- gap:20px;
-}
-.project{
- background:white;padding:25px;
- border-radius:14px;
- border:1px solid #e3ebe3;
- border-bottom:4px solid #83a98a;
-}
-.project h3{color:var(--green)}
-.project p{color:var(--muted);font-size:14px}
-.tag{
- display:inline-block;background:var(--sage);
- color:var(--green);padding:5px 10px;
- border-radius:5px;font-size:12px;
-}
-.education h3{color:var(--green)}
-.contact{text-align:center;background:#eaf2e8}
-footer{
- background:var(--dark);
- color:white;text-align:center;
- padding:30px 15px;
-}
-footer a{color:#d4e9d3}
-@media(max-width:650px){
- nav{justify-content:center;gap:12px}
- nav div{text-align:center}
- nav a{display:inline-block;margin:5px}
- .about-grid{grid-template-columns:1fr}
- .hero{padding:65px 17px}
-}
- 
-/* PUBLICATIONS STYLE */
-
-#publications .project {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-#publications .project:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8f4;
+    color: #34443b;
+    line-height: 1.7;
 }
- 
 
-<a href="publications.html">Publications</a>
+header {
+    background: #244b3a;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
 
-#publications .project a {
-    display: inline-block;
-    margin-top: 12px;
-    color: #285b46;
+header h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+nav {
+    background: #183729;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
     font-weight: bold;
-    font-size: 13px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #b9d8bd;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+section {
+    background: white;
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    scroll-margin-top: 75px;
+}
+
+h2 {
+    color: #24543d;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #dce8dd;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #365b45;
+    margin: 12px 0 6px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.project-card, .publication-card {
+    border-left: 4px solid #72977b;
+    padding: 18px;
+    margin: 18px 0;
+    background: #f8faf7;
+    border-radius: 5px;
+}
+
+.publication-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #286343;
+    font-weight: bold;
     text-decoration: none;
 }
 
-#publications .project a:hover {
+.publication-card a:hover {
     text-decoration: underline;
 }
 
-#publications .project h3 {
-    font-size: 17px;
-    line-height: 1.5;
+.contact a {
+    color: #286343;
+    text-decoration: none;
 }
 
+footer {
+    background: #183729;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:650px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 22px 18px;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<nav>
- <div class="logo">NUZHAT</div>
- <div>
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#skills">Skills</a>
-  <a href="#projects">Projects</a>
-  <a href="#contact">Contact</a>
- </div>
-</nav>
-
-<header class="hero">
- <div class="eyebrow">AGRICULTURE • DATA • RESEARCH</div>
- <h1>Nuzhat Tabassum Muniza</h1>
- <p>Agriculture Graduate | R Programmer |
- Research Enthusiast</p>
- <p>Exploring Data, Understanding Research
- and Creating Meaningful Insights.</p>
- <a class="btn" href="#projects">Explore My Work</a>
- <a class="btn light"
- href="https://github.com/n019783">GitHub Profile</a>
+<header>
+    <h1>Nuzhat Tabassum Muniza</h1>
+    <p>Agriculture Graduate | Research Enthusiast | Data Analysis</p>
+    <p>Soil Science | Sustainable Agriculture | Plant Health</p>
 </header>
 
-<section class="container" id="about">
- <div class="heading">
-  <small>GET TO KNOW ME</small>
-  <h2>About Me</h2>
- </div>
- <div class="about-grid">
-  <div class="profile">
-   <div class="initial">N</div>
-   <h3>Nuzhat Muniza</h3>
-   <p>Agriculture Graduate<br>Bangladesh</p>
-   
-<!-- RESEARCH PUBLICATIONS -->
-<section id="publications" class="container">
-    <div class="heading">
-        <small>RESEARCH & SCHOLARLY CONTRIBUTIONS</small>
-        <h2>Research Publications</h2>
-        <p>My research contributions in soil science, environmental sustainability and agricultural innovation.</p>
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <h3>Hello, Welcome to My Portfolio!</h3>
+
+    <p>
+    I am Nuzhat Tabassum Muniza, an Agriculture graduate from
+    Patuakhali Science and Technology University, Bangladesh.
+    My academic interests include soil science, sustainable
+    agriculture, plant health, postharvest technology and
+    environmental sustainability.
+    </p>
+
+    <p>
+    I am passionate about scientific research and data-driven
+    approaches to understanding agricultural challenges.
+    My research experiences have introduced me to soil
+    management, biochar applications, postharvest technology
+    and agricultural data analysis.
+    </p>
+
+    <p>
+    My long-term goal is to pursue higher education and
+    contribute to agricultural and environmental research.
+    </p>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+
+    <h2>Education</h2>
+
+    <h3>B.Sc. (Honours) in Agriculture</h3>
+
+    <p><strong>Patuakhali Science and Technology University</strong></p>
+    <p>Bangladesh | 2022–2026</p>
+
+    <p>
+    Academic interests: Soil Science, Agronomy, Horticulture,
+    Plant Pathology and Sustainable Agriculture.
+    </p>
+
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <h3>Data Analysis</h3>
+
+    <ul>
+        <li>R Programming</li>
+        <li>Microsoft Excel</li>
+        <li>SPSS</li>
+        <li>Python (Basic)</li>
+        <li>Data Visualization</li>
+    </ul>
+
+    <h3>Research Skills</h3>
+
+    <ul>
+        <li>Scientific Literature Review</li>
+        <li>Research Documentation</li>
+        <li>Experimental Data Collection</li>
+        <li>Scientific Writing</li>
+        <li>Postharvest Quality Assessment</li>
+    </ul>
+
+    <h3>Professional Skills</h3>
+
+    <ul>
+        <li>Teamwork and Leadership</li>
+        <li>Communication and Presentation</li>
+        <li>Field-Level Agricultural Activities</li>
+        <li>Research Coordination</li>
+    </ul>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+
+    <h2>Projects & Research Experience</h2>
+
+    <div class="project-card">
+
+        <h3>Salt Stress and Biochar-Enriched Vermicompost in Beetroot</h3>
+
+        <p>
+        Undergraduate thesis investigating the interactive
+        effects of salt stress and biochar-enriched vermicompost
+        on the growth, yield and quality of beetroot.
+        </p>
+
     </div>
 
-    <div class="grid">
+    <div class="project-card">
 
-        <div class="project">
-            <span class="tag">Springer Nature · 2026</span>
-            <h3>Toxicological Risks of Industrial Waste in Agricultural Soils for Food Safety and Environmental Sustainability</h3>
-            <p>Discover Soil · Review Article</p>
-            <p>DOI: 10.1007/s44378-026-00309-7</p>
-            <a href="https://doi.org/10.1007/s44378-026-00309-7" target="_blank">Read Publication ↗</a>
-        </div>
+        <h3>Banana Edible Coating Research</h3>
 
-        <div class="project">
-            <span class="tag">Springer Nature · 2026</span>
-            <h3>Biochar-Based Strategies for Improving Soil Fertility and Mitigating Environmental Pollution</h3>
-            <p>Discover Environment · Review Article</p>
-            <p>DOI: 10.1007/s44274-026-00730-3</p>
-            <a href="https://doi.org/10.1007/s44274-026-00730-3" target="_blank">Read Publication ↗</a>
-        </div>
-
-        <div class="project">
-            <span class="tag">Journal Article · 2026</span>
-            <h3>GeoAI Driven Precision Agriculture: Enhancing Crop Productivity and Sustainability in Changing Climate</h3>
-            <p>World News of Natural Sciences · 66 · 165–192</p>
-            <p>DOI: 10.5281/zenodo.20046275</p>
-            <a href="https://doi.org/10.5281/zenodo.20046275" target="_blank">Read Publication ↗</a>
-        </div>
-
-        <div class="project">
-            <span class="tag">ScienceDirect · 2026</span>
-            <h3>Publication title to be added</h3>
-            <p>Journal article · Full details pending verification</p>
-            <a href="https://www.sciencedirect.com/science/article/pii/S2950476726000061" target="_blank">Read Publication ↗</a>
-        </div>
+        <p>
+        Research experience in postharvest technology,
+        evaluating edible coating treatments and their effects
+        on banana ripening, weight loss, firmness and quality.
+        </p>
 
     </div>
+
+    <div class="project-card">
+
+        <h3>Papaya Chitosan Coating Research</h3>
+
+        <p>
+        Research activities involving chitosan-based treatments
+        and postharvest quality assessment to improve papaya
+        shelf life.
+        </p>
+
+    </div>
+
+    <div class="project-card">
+
+        <h3>Soil Contamination and Environmental Assessment</h3>
+
+        <p>
+        Academic research exposure to soil trace-element
+        assessment and environmental pollution indicators.
+        </p>
+
+    </div>
+
 </section>
 
-  </div>
-  <div class="card">
-   <h3>Hello, Welcome to My Portfolio!</h3>
-   <p>
-   I am an Agriculture Graduate from PSTU
-   with an interest in Data Analysis,
-   Research and Data Visualization.
-   </p>
-   <p>
-   I enjoy exploring data, working with
-   R Programming and learning analytical
-   approaches to understand real-world
-   agricultural and research problems.
-   </p>
-  </div>
- </div>
+<!-- PUBLICATIONS SECTION -->
+<section id="publications">
+
+    <h2>Research Publications</h2>
+
+    <p>
+    My research contributions and scientific publications
+    related to agricultural science, soil science,
+    environmental sustainability and agricultural technologies.
+    </p>
+
+    <div class="publication-card">
+
+        <h3>Toxicological Risks of Industrial Waste in Agricultural Soils for Food Safety and Environmental Sustainability</h3>
+
+        <p><strong>Journal:</strong> Discover Soil</p>
+        <p><strong>Year:</strong> 2026</p>
+        <p><strong>DOI:</strong> 10.1007/s44378-026-00309-7</p>
+
+        <a href="https://doi.org/10.1007/s44378-026-00309-7"
+        target="_blank">View Publication →</a>
+
+    </div>
+
+    <div class="publication-card">
+
+        <h3>Biochar-Based Strategies for Improving Soil Fertility and Mitigating Environmental Pollution</h3>
+
+        <p><strong>Journal:</strong> Discover Environment</p>
+        <p><strong>Year:</strong> 2026</p>
+        <p><strong>DOI:</strong> 10.1007/s44274-026-00730-3</p>
+
+        <a href="https://doi.org/10.1007/s44274-026-00730-3"
+        target="_blank">View Publication →</a>
+
+    </div>
+
+    <div class="publication-card">
+
+        <h3>GeoAI Driven Precision Agriculture: Enhancing Crop Productivity and Sustainability in Changing Climate</h3>
+
+        <p><strong>Publication:</strong> World News of Natural Sciences</p>
+        <p><strong>Year:</strong> 2026</p>
+        <p><strong>DOI:</strong> 10.5281/zenodo.20046275</p>
+
+        <a href="https://doi.org/10.5281/zenodo.20046275"
+        target="_blank">View Publication →</a>
+
+    </div>
+
+    <div class="publication-card">
+
+        <h3>ScienceDirect Research Publication</h3>
+
+        <p><strong>Platform:</strong> ScienceDirect</p>
+        <p><strong>Year:</strong> 2026</p>
+
+        <a href="https://www.sciencedirect.com/science/article/pii/S2950476726000061"
+        target="_blank">View Publication →</a>
+
+    </div>
+
 </section>
 
-<section class="container" id="education">
- <div class="heading">
-  <small>ACADEMIC BACKGROUND</small>
-  <h2>Education</h2>
- </div>
- <div class="card education">
-  <h3>Agriculture Graduate</h3>
-  <p>Patuakhali Science and Technology
-  University (PSTU), Bangladesh</p>
-  <p>Academic interests: Agricultural Science, Soil and Environmental Management, Water Resources Management, Geospatial Analysis (GIS), Remote Sensing, Sustainable Agriculture, and Research & Data Analytics..</p>
- </div>
-</section>
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
 
-<section class="container" id="skills">
- <div class="heading">
-  <small>WHAT I WORK WITH</small>
-  <h2>Technical Skills</h2>
- </div>
- <div class="card">
-  <div class="skills">
-   <span>R Programming</span>
-   <span>Data Analysis</span>
-   <span>Statistical Analysis</span>
-   <span>Data Visualization</span>
-   <span>Agricultural Research</span>
-   <span>Research Writing</span>
-  </div>
- </div>
-</section>
+    <h2>Contact</h2>
 
-<section class="container" id="projects">
- <div class="heading">
-  <small>MY WORK</small>
-  <h2>Projects & Research</h2>
- </div>
- <div class="grid">
-  <div class="project">
-   <span class="tag">R Programming</span>
-   <h3>Data Analysis Projects</h3>
-   <p>R-based data analysis and statistical
-   exploration.</p>
-  </div>
-  <div class="project">
-   <span class="tag">Visualization</span>
-   <h3>Data Visualization</h3>
-   <p>Presenting data through meaningful
-   charts, graphs and maps.</p>
-  </div>
-  <div class="project">
-   <span class="tag">Research</span>
-   <h3>Agricultural Research</h3>
-   <p>Research interests in agriculture,
-   data and evidence-based analysis.</p>
-  </div>
- </div>
-  
-<footer id ="contact">
-  <div style="display:flex; justify-content:center; gap:35px; padding:20px;">
+    <p>
+    <strong>Email:</strong>
+    <a href="mailto:nujhatmunija195@gmail.com">
+    nujhatmunija195@gmail.com</a>
+    </p>
 
+    <p>
+    <strong>LinkedIn:</strong>
     <a href="https://www.linkedin.com/in/nuzhattabassummuniza"
-       target="_blank" style="color:#ffffff; font-size:30px; text-decoration:none;">in</a>
+    target="_blank">View LinkedIn Profile</a>
+    </p>
 
-    <a href="mailto:nujhatmunija195@gmail.com"
-       style="color:#ffffff; font-size:30px; text-decoration:none;">✉</a>
+    <p><strong>Location:</strong> Barishal, Bangladesh</p>
 
-    <a href="tel:+8801978384804"
-       style="color:#ffffff; font-size:30px; text-decoration:none;">☎</a>
+</section>
 
-  </div>
+</div>
 
-  <h3>Nuzhat Tabassum Muniza</h3>
-  <p>Agriculture | Data Analysis | Research</p>
-  <p>© 2026 All Rights Reserved</p>
+<footer>
+    <p>© 2026 Nuzhat Tabassum Muniza | Research Portfolio</p>
 </footer>
 
 </body>
